@@ -99,7 +99,7 @@ body {
   h2 {
     font-size: 3rem;
     font-family: "Playfair Display", serif;
-    margin: 1rem;
+    margin-bottom: 2rem;
   }
 }
 .work-container {
@@ -115,6 +115,7 @@ body {
   flex-direction: column;
   background-color: #fff;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
 }
 
 .project-content {
@@ -142,5 +143,63 @@ body {
     width: 100%;
     height: 250px;
     object-fit: cover;
+  }
+}
+
+.contact {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0891b2;
+}
+
+.contact-wrapper {
+  color: #fff;
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+
+.contact-content {
+  display: flex;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 1rem;
+  font-size: 1.25rem;
+
+  img {
+    filter: brightness(0) invert(1);
+  }
+}
+
+.contact .image-wrapper {
+  width: 420px;
+
+  img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.contact .phone-wrapper,
+.contact .email-wrapper {
+  display: flex;
+
+  justify-content: start;
+  align-items: center;
+  gap: 12px;
+  img {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
   }
 }
