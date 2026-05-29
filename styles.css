@@ -34,7 +34,7 @@ body {
   margin: 0 auto;
 }
 
-.image-wrapper {
+.about .image-wrapper {
   position: relative;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
   h1 {
@@ -50,7 +50,7 @@ body {
   img {
     display: block;
     object-fit: cover;
-    width:420px;
+    width: 420px;
     height: 500px;
   }
 }
@@ -85,4 +85,62 @@ body {
     cursor: pointer;
   }
   align-self: end;
+}
+
+.work {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+.work-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  h2 {
+    font-size: 3rem;
+    font-family: "Playfair Display", serif;
+    margin: 1rem;
+  }
+}
+.work-container {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.project-content {
+  padding: 1rem;
+  padding-bottom: 3rem;
+}
+
+.project-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h3 {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+.project-description {
+  line-height: 1.25;
+  padding: 1rem 0;
+}
+.work .image-wrapper {
+  img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
 }
